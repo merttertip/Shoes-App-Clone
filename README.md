@@ -4,6 +4,8 @@
     Bu proje göze hitap eden estetik bir Ayakkabı alışveriş web sitesi tasarımıdır. Zarif dizaynıyla dikkatleri çekmektedir.
 </p>
 
+![Image](https://github.com/user-attachments/assets/3170685b-6b59-4390-a70c-4f1475d21a3b)
+
 <hr>
 
 <h2>Projenin Özellikleri </h2>
